@@ -104,7 +104,7 @@ $ spike +signature=example.signature.output +signature-granularity=4 example
 The exception to this is the RISC-V Architecture Compliance test-suite since the Compliance framework relies on a set of previously generated, self checking test-programs which dump signatures.
 
 ##### Host Target Interface
-Spike supports a console emulator called the host target interface (HTIF) which has a number of useful features when using Spike as a simulator.
+Spike supports a console emulator called the Berkeley Host Target Interface ([HTIF](https://defermelowie.github.io/post/riscv-htif/)) which has a number of useful features when using Spike as a simulator.
 The HTIF has been called [an experiment that got out of the lab](https://github.com/riscv-software-src/riscv-isa-sim/issues/364#issuecomment-607657754),
 and although it is not a RISC-V standard, it is in such widespread use within the RISC-V community that CORE-V-VERIF has moved to partially support it.
 
